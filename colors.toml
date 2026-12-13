@@ -1,0 +1,37 @@
+# Dawg Pound • Cleveland, Ohio
+mode = "dark"
+
+accent = "#ff560e"
+selection = "#582b15"
+muted = "#978274"
+
+# Brown leather under stadium lights
+background = "#120d0a"
+dark_background = "#0d0907"
+darker_background = "#070504"
+lighter_background = "#2b1d16"
+
+foreground = "#e7d9c6"
+dark_foreground = "#ac9986"
+light_foreground = "#f6e7d2"
+bright_foreground = "#fff6e7"
+
+hyprland_active_border = "rgba(f34a07ff)"
+hyprland_inactive_border = "rgba(4c3222ff)"
+
+# Terminal directories and editor functions take the helmet orange.
+red = "#f65c59"
+yellow = "#e7ae4c"
+orange = "#ff641c"
+green = "#9db86c"
+cyan = "#84b6be"
+blue = "#ff7735"
+magenta = "#cf899f"
+brown = "#bd8056"
+
+bright_red = "#ff8380"
+bright_yellow = "#ffd17b"
+bright_green = "#bdda83"
+bright_cyan = "#acd8e0"
+bright_blue = "#ff9c58"
+bright_magenta = "#e9a9bd"

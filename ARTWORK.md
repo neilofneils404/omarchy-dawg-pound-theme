@@ -1,0 +1,46 @@
+# Dawg Pound artwork
+
+All four wallpapers were made with the built-in OpenAI image generator. Each illustration uses a limited palette of deep brown, orange, black and warm ivory inspired by Cleveland hardcore show posters.
+
+| Wallpaper | Original size | Desktop JPEG |
+| --- | --- | --- |
+| [Fourth and Lake](backgrounds/1-fourth-and-lake.jpg) | 1555 × 1011 | 2560 × 1664 |
+| [Off the Chain](backgrounds/2-off-the-chain.jpg) | 1555 × 1011 | 2560 × 1664 |
+| [Through the Tunnel](backgrounds/3-through-the-tunnel.jpg) | 1555 × 1012 | 2560 × 1664 |
+| [Lake Effect](backgrounds/4-lake-effect.jpg) | 1556 × 1011 | 2560 × 1664 |
+
+The desktop files use Lanczos upscaling and 4:4:4 JPEG encoding to preserve the narrow orange and ivory lines. The figure in Through the Tunnel is fictional.
+
+## Illustration prompts
+
+### Fourth and Lake
+
+```text
+Use case: stylized-concept. Make one original full-bleed LANDSCAPE 20:13 ratio 2560 x 1664 computer wallpaper. Cleveland Browns in December. A single battered, authentic Cleveland Browns American football helmet on a rough frozen muddy field at night, almost black on black, the orange and the bone-white slamming out of the darkness. A low three-quarter front view, facing LEFT, tipped forward slightly into the frozen dirt. The helmet is big and iconic, centered around 65% from the left, fully contained within the frame, occupying about 64% of the height. Left two fifths of frame empty rich black, tremendous negative space. Dark foreground.
+Identity matters: vivid deep safety orange blank shell, NO side decal, one white center stripe longitudinally down the crown flanked by two narrower very dark brown stripes flush against it, iconic white painted metal football cage, scuffed white snaps and ear hole. A small authentic white bumper over the facemask reads exactly "BROWNS" in bold dark brown caps. ONLY that word. Pitch black empty interior, no person. Flecks of snow clinging to the top, muddy scuffs, paint gouges, wet black grass under it. A few fine dry streaks of bright snow whipped almost horizontally through a very narrow shaft of light, disappearing into the black.
+Art direction: an analog sports photograph torn from a Cleveland underground hardcore show flyer, enlarged into a masterfully hand-pulled limited-ink screenprint on black. Very graphic harsh side light, enormous BLACK shadows, tactile sharply resolved distressed halftone texture and abraded ink, convincing physical detail, grit and strength. Very selective palette, 70 percent pure BLACK, hot red-orange #ff5000, darkest seal brown and a sparing amount of dirty bone-white ink. A single uncompromising image. No gradients, no blue, no sky, no horizon, no orange glow around the object, no flames, no smoke, no stadium lights, no poster text, no other words, no watermark, no borders or mockup.
+```
+
+### Off the Chain
+
+```text
+Use case: stylized-concept. A 20:13 landscape wallpaper at 2560 x 1664. Fierce Cleveland Browns Dawg Pound fan art in the idiom of a 1980s Cleveland hardcore punk gig print on BLACK paper. Full bleed. An incredible, tough, highly detailed anatomically convincing American bulldog, snarling fiercely towards the left, close three-quarter profile, with a huge folded neck, small folded ears, furrowed brow, glints of ivory teeth, slobber flying, short hair, one tiny orange glint in a dark eye. Only its powerful head and neck come out of the ink-black background in the RIGHT half of the image. A stout leather collar in bold Cleveland Browns orange with a clean WHITE stripe flanked tightly by two narrower DARK BROWN stripes running along the length of the orange collar, scarred steel rivets, a heavy hanging metal tag stamped "216". Massive blackened steel chain pulling taut across the lower right to the right edge. Behind its head a flat, solid block of scraped and distressed safety orange ink in three diagonal paint swipes like claw slashes climbing up and to the right. Keep the whole head within the frame, ear tips with space above. Left 40% and top left stay empty absolute black.
+Gorgeous master printmaker's wood engraving with very fine hatching in the fur, broken stippling, extremely tactile sharp broken halftone ink, weathered paper texture only on the lit areas. High contrast, vast pools of hard black shadow. Four spot inks only: 70% black, dark chocolate brown, electric red-orange #ff5000 and warm dirty ivory for sparing highlights. Iconic, aggressive, sophisticated street art. Keep it dark. No cartoon mascot, no human body, no frame or badge shape, no glowing eyes, no fire, no colorful scenery, no neon, no extra graphics, no words, no lettering besides the 216, no logos or watermarks, no signatures.
+```
+
+### Through the Tunnel
+
+```text
+Use case: stylized-concept. One original full-bleed LANDSCAPE 20:13 Cleveland Browns desktop wallpaper, 2560 x 1664. A single monumental, anonymous, fictional professional American football player seen DIRECTLY FROM BEHIND, standing on the threshold of a pitch-black concrete stadium tunnel about to walk into a Cleveland night game. No face visible. Low angle, broad-shouldered heroic silhouette, physically imposing. Frame from back of hips to helmet. His entire orange helmet, the full width of both his shoulders, and his jersey number all completely in frame. Center him with a bit of black air above the helmet, both sides a vast mass of black negative space. A hard, narrow horizontal band of orange-lit bleachers packed with a dark dense crowd at shoulder height behind him. A few small searing banks of lights on either side accentuate the silhouette. Worn steel railings, black tunnel edges and floor melt into absolute black. Flecks of windblown snow.
+His battered Cleveland Browns helmet is a deep vivid safety orange blank shell, with ONE bone-white center stripe down the crown flanked by two narrower dark brown stripes flush against it. Jersey is the darkest brown almost black mesh, over football pads. Each sleeve carries orange-white-orange horizontal stripes. Across his upper back, the single nameplate reads exactly "CLEVELAND" in dirty ivory condensed athletic caps, and directly below it the enormous bold squared American football block numerals "46" in weathered bone-white. Only those two inscriptions. The number is the focal point. No other lettering, sponsors, badges, logos, helmet numbers or emblems.
+Make it look like an analog sports photograph torn from a Cleveland underground hardcore gig flyer and enlarged to a gorgeously hand-pulled limited-ink screenprint on BLACK paper. Extremely graphic hard chiaroscuro and razor-sharp detail in the jersey knit, scratched paint, shoulder stitching, ink flecks, tactile coarse broken halftones and masterful fine engraved crosshatching. Palette strictly limited to 70 percent absolute BLACK, dark chocolate brown, hot electric red-orange #ff5000, sparing dirty ivory. Aggressive, authentic, visceral. No gradients, neon, blue, purple, yellow, flames, smoke, mist, added typography, title, poster frame, watermark or mockup.
+
+```
+
+### Lake Effect
+
+```text
+Use case: stylized-concept. A beautiful restrained full-bleed LANDSCAPE 20:13 wallpaper at 2560 x 1664. Lake-effect snow at night. A sweeping, dark panoramic view of the open-air Cleveland lakefront American football stadium from deep in the corner stands, on an angle, looking along the end zone. The upper 53 percent is a vast luxurious expanse of empty, almost solid INK BLACK winter night sky. Strong, dramatic perspective, with layered terraces of packed black crowds and sharp skeletons of steel cantilevered stadium canopies receding from the right edge into the distance towards the left. A single bold horizontal stadium fascia sign integrated into the opposite end-zone stands, slightly right of center, with exactly "DAWG POUND" in chunky, sharply legible hot orange condensed athletic block capitals on black. Make it a real stadium sign, in perspective. Small rows of orange stadium lights glint through the dark, grazing the rims of the stands, as a fine dusting of tiny windblown diagonal snow specks catches their light. A lone pale NFL goalpost on the field. Just a slim wedge of dark burnt-orange gridiron with fine bone-white yard stripes visible between the stands and the shadowy foreground. Foreground silhouettes of a few woolly hats and raised fists on the bottom edge, disappearing into rich black. Restrained, monumental, lonely, electric. A dark minimal desktop wallpaper with empty space above and extraordinary detail below.
+An analog photograph reduced to a gorgeously hand-pulled 1980s Cleveland hardcore punk screenprint on BLACK paper. Master printmaker's intensely detailed wood engraving, very fine hatching, tactile distressed coarse halftones, abraded ink flecks, sharp silhouettes, enormous pools of hard black shadow. Very selective palette: 80% pure BLACK, very dark chocolate brown, electric red-orange #ff5000, scant dirty warm ivory highlights. Keep it truly dark, high contrast and graphic. NO white sky, no green grass, blue, bright colored lights, gradients, cartoon, illustration outline, moon, fireworks, stars, fire, smoke, score graphics, screen graphics, lettering other than the DAWG POUND sign, sponsor markings, logos, borders, poster title, watermark or mockup.
+
+```

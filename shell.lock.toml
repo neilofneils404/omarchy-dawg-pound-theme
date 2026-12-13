@@ -1,0 +1,12 @@
+[lock]
+background = "#0d0907"
+background-alpha = 0.97
+text = "#fff6e7"
+placeholder = "#ac9986"
+text-error = "#ff8380"
+border = "#bd8056"
+border-active = "hyprland.active-border"
+border-error = "#f65c59"
+border-alpha = 1.0
+selection = "#ff560e"
+selection-alpha = 0.34
